@@ -13,7 +13,7 @@ not.
 |---|---|---|
 | `full-send` | "full send" | Takes a change to a merged PR with nobody watching: proves it, reviews it, files it, babysits it, merges it. |
 | `full-stop` | "full stop" | Same as `full-send`, but stops when the PR is ready for you to merge. |
-| `council` | "council" | Gets review from two models, Claude and Codex, and loops until they agree. |
+| `council` | "council" | Gets review from three models, Claude, Codex, and Gemini, and loops until they agree. |
 | `sol-loop` | "sol loop" | GPT Sol reviews and Claude fixes, in a loop until Sol finds no more errors. |
 | `sol-review` | "sol review" | Gets one review from GPT Sol and posts the findings as inline PR comments. Changes no code. |
 | `neon-loop` | "neon loop" | Gemini 4 Neon reviews and Claude fixes, in a loop until Neon finds no more errors. |

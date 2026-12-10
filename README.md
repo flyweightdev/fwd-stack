@@ -40,6 +40,7 @@ Some skills call others. Install the ones they need too:
 git clone https://github.com/flyweightdev/fwd-stack
 cp -R fwd-stack/skills/* ~/.claude/skills/   # Claude Code
 cp -R fwd-stack/skills/* ~/.codex/skills/    # Codex
+cp -R fwd-stack/skills/* ~/.gemini/skills/   # Gemini CLI
 ```
 
 ## Requirements

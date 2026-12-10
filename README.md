@@ -16,6 +16,8 @@ not.
 | `council` | "council" | Gets review from two models, Claude and Codex, and loops until they agree. |
 | `sol-loop` | "sol loop" | GPT Sol reviews and Claude fixes, in a loop until Sol finds no more errors. |
 | `sol-review` | "sol review" | Gets one review from GPT Sol and posts the findings as inline PR comments. Changes no code. |
+| `neon-loop` | "neon loop" | Gemini 4 Neon reviews and Claude fixes, in a loop until Neon finds no more errors. |
+| `neon-review` | "neon review" | Gets one review from Gemini 4 Neon and posts the findings as inline PR comments. Changes no code. |
 | `show-proof` | (automatic) | Takes a screenshot of visible changes, checks it, and shows it in the T3 thread when the task is done. |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
 | `takeover` | "take over" | Finishes someone else's PR, branch, or agent thread, and keeps their credit. |
@@ -28,6 +30,7 @@ Some skills call others. Install the ones they need too:
 - `full-send` uses `sol-loop`, `file-pr`, and `babysit-pr`.
 - `full-stop` uses `full-send`.
 - `sol-review` uses `sol-loop` and `leaving-pr-comments`.
+- `neon-review` uses `neon-loop` and `leaving-pr-comments`.
 - `takeover` uses `modernize`, `file-pr`, `babysit-pr`, and `leaving-pr-comments`.
 - `file-pr`, `babysit-pr`, and `modernize` use `leaving-pr-comments`.
 
@@ -43,9 +46,9 @@ cp -R fwd-stack/skills/* ~/.codex/skills/    # Codex
 
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`).
 - `python3` for `babysit-pr`'s `pr-wait` script.
-- `council`, `sol-loop`, and `sol-review` need subagents on other providers'
-  models. T3 Code does this with `delegate_task`. Otherwise you need a harness
-  that can run those models.
+- `council`, `sol-loop`, `sol-review`, `neon-loop`, and `neon-review` need
+  subagents on other providers' models. T3 Code does this with
+  `delegate_task`. Otherwise you need a harness that can run those models.
 
 ## Make them yours
 

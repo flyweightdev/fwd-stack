@@ -20,8 +20,8 @@ not.
 | `sol-review` | "sol review" | Gets one review from GPT Sol and posts the findings as inline PR comments. Changes no code. |
 | `neon-loop` | "neon loop" | Gemini 4 Neon reviews and Claude fixes, in a loop until Neon finds no more errors. |
 | `neon-review` | "neon review" | Gets one review from Gemini 4 Neon and posts the findings as inline PR comments. Changes no code. |
-| `opus-loop` | "opus loop" | Claude Opus 5.5 (high effort) reviews and Claude fixes, in a loop until Opus finds no more errors. |
-| `opus-review` | "opus review" | Gets one review from Claude Opus 5.5 and posts the findings as inline PR comments. Changes no code. |
+| `opus-loop` | "opus loop" | Claude Opus 5.6 (high effort) reviews and Claude fixes, in a loop until Opus finds no more errors. |
+| `opus-review` | "opus review" | Gets one review from Claude Opus 5.6 and posts the findings as inline PR comments. Changes no code. |
 | `show-proof` | (automatic) | Takes a screenshot of visible changes, checks it, and shows it in the T3 thread when the task is done. |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
 | `takeover` | "take over" | Finishes someone else's PR, branch, or agent thread, and keeps their credit. |

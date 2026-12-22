@@ -54,7 +54,7 @@ missing or pre-failing checks in the brief.
 
 ## 2. Start Opus
 
-In T3, call `orchestrator_capabilities`. Pick Claude Opus 5.5 unless the user
+In T3, call `orchestrator_capabilities`. Pick Claude Opus 5.6 unless the user
 named another version. Do not hardcode an ID. Opus runs on `reasoningEffort: high`,
 passed in `delegate_task`'s `target.options` (e.g. `{"reasoningEffort":"high"}`).
 Always set it: do not rely on the model's default. Use another effort only if

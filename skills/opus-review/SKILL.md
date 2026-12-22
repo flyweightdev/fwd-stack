@@ -5,7 +5,7 @@ description: Use when the user asks for a review with Opus, or says "opus review
 
 # opus-review
 
-Get one independent review of the current change from Claude Opus 5.5. Post the
+Get one independent review of the current change from Claude Opus 5.6. Post the
 findings as inline comments if there is a PR, then report them. This never
 changes code.
 
@@ -24,8 +24,8 @@ named, such as security or migrations.
 
 ## 2. Start Opus
 
-Use Claude Opus 5.5 at high reasoning effort, unless the user names another
-version or effort. Do not hardcode a model ID: pick the Claude Opus 5.5 ID the
+Use Claude Opus 5.6 at high reasoning effort, unless the user names another
+version or effort. Do not hardcode a model ID: pick the Claude Opus 5.6 ID the
 route offers (in T3, from `orchestrator_capabilities`). Start one reviewer as described in
 "Start Opus" in [opus-loop](../opus-loop/SKILL.md), which covers the T3 and native
 routes, waiting, and failures. The reviewer is a fresh agent even if this
